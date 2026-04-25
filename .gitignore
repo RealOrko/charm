@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Local environments
+.venv/
+venv/
+env/
+
+# Model artifacts and downloaded data
+checkpoints/
+*.pt
+.charm_data/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Claude Code project-local files
+.claude/
